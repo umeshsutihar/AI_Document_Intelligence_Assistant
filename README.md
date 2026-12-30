@@ -1,1 +1,1 @@
-# AI_Document_Intelligence_Assistant
+# AI_Document_Intelligence_Assistant_Demo
